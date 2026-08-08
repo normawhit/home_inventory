@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>House Photo Index</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f4f1;
+      color: #222;
+    }
+
+    .page {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 28px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 34px;
+    }
+
+    .intro {
+      margin: 0 0 24px;
+      font-size: 18px;
+    }
+
+    .room-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+    }
+
+    .room-card {
+      display: block;
+      min-height: 190px;
+      overflow: hidden;
+      border: 3px solid #315d4c;
+      border-radius: 14px;
+      background: white;
+      color: #222;
+      text-decoration: none;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.16);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .room-card:hover,
+    .room-card:focus {
+      transform: translateY(-3px);
+      box-shadow: 0 7px 18px rgba(0, 0, 0, 0.22);
+      outline: 4px solid #b8d3c8;
+      outline-offset: 2px;
+    }
+
+    .room-icon {
+      height: 135px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #d9e4de;
+      font-size: 58px;
+    }
+
+    .room-name {
+      min-height: 55px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      background: #315d4c;
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .page {
+        padding: 18px;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+
+      .room-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .room-icon {
+        height: 110px;
+        font-size: 46px;
+      }
+
+      .room-name {
+        font-size: 17px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>House Photo Index</h1>
+    <p class="intro">Click a room to view its photographs.</p>
+
+    <div class="room-grid">
+      <a class="room-card" href="Kitchen/index.html">
+        <div class="room-icon">🍳</div>
+        <div class="room-name">Kitchen</div>
+      </a>
+      <a class="room-card" href="Living Room/index.html">
+        <div class="room-icon">🛋️</div>
+        <div class="room-name">Living Room</div>
+      </a>
+      <a class="room-card" href="Keith's Office/index.html">
+        <div class="room-icon">🖥️</div>
+        <div class="room-name">Keith’s Office</div>
+      </a>
+      <a class="room-card" href="Master Bedroom/index.html">
+        <div class="room-icon">🛏️</div>
+        <div class="room-name">Master Bedroom</div>
+      </a>
+      <a class="room-card" href="Keith's bedroom/index.html">
+        <div class="room-icon">🛏️</div>
+        <div class="room-name">Keith’s Bedroom</div>
+      </a>
+      <a class="room-card" href="Hallway/index.html">
+        <div class="room-icon">🚪</div>
+        <div class="room-name">Hallway</div>
+      </a>
+      <a class="room-card" href="Basement bedroom/index.html">
+        <div class="room-icon">🛏️</div>
+        <div class="room-name">Basement Bedroom</div>
+      </a>
+      <a class="room-card" href="Sewing room/index.html">
+        <div class="room-icon">🧵</div>
+        <div class="room-name">Sewing Room</div>
+      </a>
+      <a class="room-card" href="Family room/index.html">
+        <div class="room-icon">📺</div>
+        <div class="room-name">Family Room</div>
+      </a>
+      <a class="room-card" href="Workshop/index.html">
+        <div class="room-icon">🛠️</div>
+        <div class="room-name">Workshop</div>
+      </a>
+      <a class="room-card" href="Garge &amp; outside/index.html">
+        <div class="room-icon">🚗</div>
+        <div class="room-name">Garage & Outside</div>
+      </a>
+      <a class="room-card" href="Porch &amp; deck/index.html">
+        <div class="room-icon">🌿</div>
+        <div class="room-name">Porch & Deck</div>
+      </a>
+      <a class="room-card" href="Main bathroom/index.html">
+        <div class="room-icon">🛁</div>
+        <div class="room-name">Main Bathroom</div>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
